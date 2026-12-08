@@ -24,6 +24,30 @@
           "value": "该递推用七个初值计算由最小元素及基数约束所定义的子多重集在各正整数索引处的个数。"
         }
       },
+      "review": {
+        "boundary_cases": "The source enumerates terms from n = 1. The limit n ≥ 8 follows from the displayed lag n − 7, and the source does not separately give a starting index for the recurrence.",
+        "correspondence": {
+          "conclusion": "The first seven values match the printed data and the displayed seventh-lag recurrence holds for every n ≥ 8.",
+          "correspondence": "The frozen manuscript, both publication languages and the formal target agree with the family, initial data, recurrence and authorship in the fixed sources.",
+          "definitions": "The source counts distinct submultisets of a ground multiset with multiplicities two below n and one at n.",
+          "hypotheses": "Each counted submultiset contains n and satisfies 5 min F ≥ |F|, using multiset cardinality.",
+          "reviewer": "site-review-RNSN691qbpvRo3JCRf7bLccBlrhzrnATkKq2zNPEfh0",
+          "scope": "This target covers Section 5 item 4 at (s,p,q) = (2,1,5). Problem 2 asks for a recurrence for all positive triples and each other numbered example fixes its own triple.",
+          "source_statement": "Chu, Geng, King, Miller, Tresch and Vasseur, Integers 26 (2026), #A53, Section 5, pp. 19–20, item 4. The same conjecture is item (4) of arXiv:2509.05158v1 (5 September 2025)."
+        },
+        "dependencies": "Mathlib.Data.Multiset.Interval supplies the finite interval and multiset operations used in the frozen target.",
+        "domains": "The counts and positive indices are natural numbers. The signed recurrence is an equality over ℤ.",
+        "evidence": {
+          "audit_sha256": "e109ed1885920ad765a82e4a24fffa6823bcddf322609ea33a3d903938ef77eb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "c106dae1b1dfe89f2db845659cec5c3a3bd6afaf94bb58c0462812a1109a59dd"
+        },
+        "nonvacuity": "Each positive index admits the singleton {n}. The recurrence already applies at n = 8.",
+        "preparer": "site-publication-f4a9178096e5c3d244a9905f577599d5ecd06c98",
+        "reviewer": "site-review-RNSN691qbpvRo3JCRf7bLccBlrhzrnATkKq2zNPEfh0",
+        "source_sha256": "1d26fbc7e78f73702666863480de6ba5e8384289874c29d90ca5525b273b81fe",
+        "target_digest": "bbe852585f94bddae2c078bb2318047efc57dfcedc3df179d377366420471b2a"
+      },
       "source": {
         "authors": [
           "Hùng Việt Chu",
@@ -39,7 +63,7 @@
         "revision": "f4a9178096e5c3d244a9905f577599d5ecd06c98",
         "sha256": "1d26fbc7e78f73702666863480de6ba5e8384289874c29d90ca5525b273b81fe"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "bbe852585f94bddae2c078bb2318047efc57dfcedc3df179d377366420471b2a"
     }
   }
